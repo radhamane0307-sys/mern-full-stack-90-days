@@ -47,6 +47,7 @@ I'm learning Full Stack Web Development step by step and documenting my daily pr
 | Day 36 | Netflix Clone Website using HTML and CSS |
 | Day 37 | Spotify Clone Project using HTML and CSS |
 | Day 38 | Foodie Hub Project using HTML and CSS |
+| Day 39 | BuyNext – Online Shopping Store using HTML5 and CSS3 |
 
 ## 🎯 Goal
 
@@ -62,8 +63,8 @@ HTML | CSS | JavaScript | React | Node.js | Express.js | MongoDB | Git | GitHub
 
 ## 📈 Progress
 
-- Completed: 38 / 90 days
-- Progress: 42.2%
+- Completed: 39 / 90 days
+- Progress: 43.3%
 
 I'm learning consistently, improving my skills, and moving toward my goal of becoming a Full Stack Developer. 🚀
 
