@@ -48,6 +48,7 @@ I'm learning Full Stack Web Development step by step and documenting my daily pr
 | Day 37 | Spotify Clone Project using HTML and CSS |
 | Day 38 | Foodie Hub Project using HTML and CSS |
 | Day 39 | BuyNext – Online Shopping Store using HTML5 and CSS3 |
+| Day 40 | Explore India – Travel & Tourism Website using HTML and CSS |
 
 ## 🎯 Goal
 
@@ -63,8 +64,8 @@ HTML | CSS | JavaScript | React | Node.js | Express.js | MongoDB | Git | GitHub
 
 ## 📈 Progress
 
-- Completed: 39 / 90 days
-- Progress: 43.3%
+- Completed: 40 / 90 days
+- Progress: 44.4%
 
 I'm learning consistently, improving my skills, and moving toward my goal of becoming a Full Stack Developer. 🚀
 
