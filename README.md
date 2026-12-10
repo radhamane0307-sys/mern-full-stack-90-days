@@ -49,7 +49,8 @@ I'm learning Full Stack Web Development step by step and documenting my daily pr
 | Day 38 | Foodie Hub Project using HTML and CSS |
 | Day 39 | BuyNext – Online Shopping Store using HTML5 and CSS3 |
 | Day 40 | Explore India – Travel & Tourism Website using HTML and CSS |
-| Day 41 | Explore India – Travel & Tourism Website using HTML and CSS |
+| Day 41 | celebria – event management using HTML and CSS |
+| | Day 42 | FitZone – Fitness Website using HTML5 and CSS3 |
 
 ## 🎯 Goal
 
@@ -65,8 +66,8 @@ HTML | CSS | JavaScript | React | Node.js | Express.js | MongoDB | Git | GitHub
 
 ## 📈 Progress
 
-- Completed: 41 / 90 days
-- Progress: 45.6%
+- Completed: 42 / 90 days
+- Progress: 46.7%
 
 I'm learning consistently, improving my skills, and moving toward my goal of becoming a Full Stack Developer. 🚀
 
